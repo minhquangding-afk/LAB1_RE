@@ -1,0 +1,114 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+.light-mode {
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+
+.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.container {
+  background-color: white;
+  width: 100%;
+  max-width: 450px; 
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.dark-mode .container {
+  background-color: #1e1e1e;
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+h2 {
+  font-size: 32px;
+  margin-top: 0;
+  margin-bottom: 10px;
+  line-height: 1.3; 
+}
+
+p {
+  margin: 8px 0;
+}
+
+.status-text {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+
+.text-green { color: #3b0df3; }
+.text-red { color: #8b3838; }
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  display: block; 
+  margin-left: auto; 
+  margin-right: auto;
+}
+
+.hobby-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px; 
+  margin-top: 20px;
+}
+
+.btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+
+.btn-theme {
+  background-color: #6c757d;
+}
+
+.btn-theme:hover {
+  background-color: #5a6268;
+}
